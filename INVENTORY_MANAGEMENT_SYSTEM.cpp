@@ -224,6 +224,7 @@ bool login() {
 
     setColor(8);
     cout << " 1. Admin\t\t2. Manager\t\t3. Cashier\n";
+    // paswword for admin(admin123) for manager(manager123) for cashier(cashier123)
     setColor(7);
 
     setColor(8);
